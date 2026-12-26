@@ -1,0 +1,11 @@
+vercel-labs/agent-skills (web-design-guidelines, vercel-react-best-practices)
+https://github.com/vercel-labs/agent-skills
+
+Licence: MIT. The repository has no LICENSE file and no licence object on the
+GitHub API. Its README states the licence in the "License" section:
+
+  ## License
+
+  MIT
+
+See https://github.com/vercel-labs/agent-skills#license.
